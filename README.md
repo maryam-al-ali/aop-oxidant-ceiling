@@ -1,6 +1,6 @@
 # aop-oxidant-ceiling
 
-[![tests](https://github.com/mm002-cloud/aop-oxidant-ceiling/actions/workflows/tests.yml/badge.svg)](https://github.com/mm002-cloud/aop-oxidant-ceiling/actions/workflows/tests.yml)
+[![tests](https://github.com/maryam-al-ali/aop-oxidant-ceiling/actions/workflows/tests.yml/badge.svg)](https://github.com/maryam-al-ali/aop-oxidant-ceiling/actions/workflows/tests.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
 
 **A mass-balance check for H₂O₂-based advanced oxidation (photo-Fenton, UV/H₂O₂, Fenton) experiments.**
@@ -46,7 +46,7 @@ Real systems waste oxidant through radical scavenging, H₂O₂ self-decompositi
 ## Install
 
 ```bash
-git clone https://github.com/mm002-cloud/aop-oxidant-ceiling.git
+git clone https://github.com/maryam-al-ali/aop-oxidant-ceiling.git
 cd aop-oxidant-ceiling
 pip install -e ".[dev]"
 ```
