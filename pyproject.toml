@@ -9,7 +9,7 @@ description = "Stoichiometric H2O2 demand and oxidant-limited mineralisation cei
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Maryam Al-Ali" }]
-requires-python = ">=3.10"
+requires-python = ">=3.9"
 dependencies = []
 keywords = ["advanced oxidation", "photo-Fenton", "UV/H2O2", "wastewater", "pharmaceuticals", "stoichiometry", "TOC"]
 classifiers = [
