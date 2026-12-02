@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aop-oxidant-ceiling"
+version = "0.1.0"
+description = "Stoichiometric H2O2 demand and oxidant-limited mineralisation ceilings for advanced oxidation (photo-Fenton, UV/H2O2) studies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Maryam Al-Ali" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["advanced oxidation", "photo-Fenton", "UV/H2O2", "wastewater", "pharmaceuticals", "stoichiometry", "TOC"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Intended Audience :: Science/Research",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+examples = ["matplotlib>=3.7", "numpy>=1.24"]
+
+[project.scripts]
+aop-ceiling = "aop_oxidant_ceiling.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
